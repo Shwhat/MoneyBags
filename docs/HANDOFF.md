@@ -13,8 +13,8 @@ Repository: https://github.com/Shwhat/MoneyBags (branch `main`). Image: `ghcr.io
 
 - Built to the program design guide (OpenSchem structure, theme, components) and the docker-server-setup conventions (Dockhand Git stack, absolute data path, no Watchtower).
 - Never use em dashes anywhere. `tests/suites/00-static.mjs` checks this.
-- Every build that changes what the program does or the rules it follows updates the About guide (`ui/about/`): the affected pages, Capabilities, and a new release notes entry. Raise the version everywhere (patch for fixes, minor for features, major only when Devon says so): `APP_VERSION` in `ui/js/core.js`, `package.json`, this file and the release notes.
-- Keep the README feature list and keyboard shortcut list current; the shortcut list also lives in `SHORTCUTS` in `ui/js/dialogs.js` and on the guide's Keyboard shortcuts page.
+- At integration, changes to what the program does or the rules it follows update the About guide (`ui/about/`): the affected pages, Capabilities, and a new release notes entry. For an authorized release, align the version everywhere (patch for fixes, minor for features, major only when explicitly assigned): `APP_VERSION` in `ui/js/core.js`, `package.json`, this file and the release notes.
+- At integration, keep the README feature list and keyboard shortcut list current; the shortcut list also lives in `SHORTCUTS` in `ui/js/dialogs.js` and on the guide's Keyboard shortcuts page.
 - Changes need relevant tests; run the full suite at integration or release.
 
 ## Decisions
