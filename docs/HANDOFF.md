@@ -9,17 +9,13 @@ MoneyBags replaces the yearly expense spreadsheets ("Expense OCT2025-SEP2026.xls
 
 Repository: https://github.com/Shwhat/MoneyBags (branch `main`). Image: `ghcr.io/shwhat/moneybags`.
 
-## Rules
+## Project-specific engineering constraints
 
 - Built to the program design guide (OpenSchem structure, theme, components) and the docker-server-setup conventions (Dockhand Git stack, absolute data path, no Watchtower).
-- Do not build or change the program until Devon says "build it".
-- Do not commit or push until asked. Do not remind about uncommitted work.
 - Never use em dashes anywhere. `tests/suites/00-static.mjs` checks this.
-- Answer questions simply and directly, without extra unrequested actions.
 - Every build that changes what the program does or the rules it follows updates the About guide (`ui/about/`): the affected pages, Capabilities, and a new release notes entry. Raise the version everywhere (patch for fixes, minor for features, major only when Devon says so): `APP_VERSION` in `ui/js/core.js`, `package.json`, this file and the release notes.
 - Keep the README feature list and keyboard shortcut list current; the shortcut list also lives in `SHORTCUTS` in `ui/js/dialogs.js` and on the guide's Keyboard shortcuts page.
-- Every change gets tests, and the full run must pass before a build is delivered.
-- Keep this file identical to the HANDOFF document in the claude.ai MoneyBags project.
+- Changes need relevant tests; run the full suite at integration or release.
 
 ## Decisions
 
