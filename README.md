@@ -2,7 +2,7 @@
 
 A shared expense tracker for two people. MoneyBags records what each person paid, works out who owes whom with the same rules as the old Monthly Expenses spreadsheet, and keeps a running balance that both people see. It runs as one small Docker container on a home server.
 
-Version 1.1.0. The full user guide is built into the program (Help > About MoneyBags, or F1) and lives in `ui/about/`.
+Version 1.2. The full user guide is built into the program (Help > About MoneyBags, or F1) and lives in `ui/about/`.
 
 ## Features
 

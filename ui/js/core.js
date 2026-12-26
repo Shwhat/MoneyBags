@@ -2,7 +2,7 @@
 /* MoneyBags: shared expense tracker for two people */
 
 // ---------- constants ----------
-const APP_VERSION = '1.1.0';
+const APP_VERSION = '1.2.0'; // the published image shows the counted version (tools/version.py)
 const BOOK_FORMAT = 1;
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
@@ -12,7 +12,7 @@ const natCmp = (a, b) => String(a ?? '').localeCompare(String(b ?? ''), undefine
 // money rounds to cents, halves away from zero (like Excel's ROUND), with a nudge for binary fractions such as 0.285
 const r2 = v => { v = +v || 0; const a = Math.round(Math.abs(v) * 100 + 1e-7) / 100; return v < 0 ? -a : a; };
 // per-user preferences (prefs.json on the server, the browser's storage without one)
-const PREFS = { theme: 'light', appVersion: null, ribbon: null, dock: null, workspace: 'Entry', workspaces: {}, cmdline: false, defaultPayer: 'auto', view: 'expenses', sort: null, yearsOpen: {} };
+const PREFS = { theme: 'light', ribbonLayout: null, ribbon: null, dock: null, workspace: 'Entry', workspaces: {}, cmdline: false, defaultPayer: 'auto', view: 'expenses', sort: null, yearsOpen: {} };
 
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 const MON3 = MONTHS.map(m => m.slice(0, 3));
