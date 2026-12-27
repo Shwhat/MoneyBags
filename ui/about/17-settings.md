@@ -29,7 +29,7 @@ Names and letters change for both people and can be undone.
 | Sort of the expense list | Any column, either direction | Date, oldest first | Column names |
 | Open years in the Years panel | Any | The year on screen | ▼ and ▶ arrows |
 
-Preferences are saved on the server for your account (prefs.json), or in the browser without a server. A new version of MoneyBags resets the ribbon to the default so new buttons appear; other preferences stay.
+Preferences are saved on the server for your account (prefs.json), or in the browser without a server. An update that changes the default ribbon resets the ribbon so new buttons appear; other preferences stay.
 
 ## Theme
 
