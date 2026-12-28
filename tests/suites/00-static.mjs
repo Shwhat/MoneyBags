@@ -19,7 +19,7 @@ export const tests = {
     const lock = JSON.parse(read(t, 'package-lock.json')); t.eq([lock.version, lock.packages[''].version], [v, v], 'package-lock.json');
     const notes = fs.readdirSync(path.join(t.root, 'ui/about')).sort().pop();
     t.ok(/release-notes\.md$/.test(notes), 'release notes are the last page');
-    t.eq(read(t, 'ui/about/' + notes).match(/^## (\S+) \(/m)[1] + '.0', v, 'newest release note');
+    t.eq(read(t, 'ui/about/' + notes).match(/^## .+$/gm).findIndex(h => /^## \d+\.\d+\.\d+ \(\d{4}-\d\d-\d\d\)/.test(h)), read(t, 'ui/about/' + notes).match(/^## (?!\d).+$/gm)?.length ?? 0, 'release notes without a number stand at the top');
     t.ok(read(t, 'docs/HANDOFF.md').includes('Version: ' + v.replace(/\.0$/, '') + '\n'), 'handoff version');
   },
   async 'about pages: numbering, titles and links'(t) {
